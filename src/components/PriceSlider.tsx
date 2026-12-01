@@ -95,7 +95,10 @@ const totalPriceRounded = Math.round(totalPrice / 50) * 50;
                 max="60"
                 className="p-2 border rounded text-center w-24 mb-4"
                 onChange={(e) => {
-                    const newValue = Math.min(60, Math.max(15, Number(e.target.value)));
+                    const newValue = Math.min(
+                        60,
+                        Math.max(15, Number(e.target.value))
+                    );
                     setValue(newValue);
                 }}
             />
@@ -121,6 +124,7 @@ const totalPriceRounded = Math.round(totalPrice / 50) * 50;
                     />
                     Ligger båten i vattnet? (+30%)
                 </label>
+
                 <label className="flex items-center mb-2">
                     <input
                         type="checkbox"
@@ -130,6 +134,7 @@ const totalPriceRounded = Math.round(totalPrice / 50) * 50;
                     />
                     Flybridge (+25%)
                 </label>
+
                 <label className="flex items-center mb-2">
                     <input
                         type="checkbox"
@@ -139,6 +144,7 @@ const totalPriceRounded = Math.round(totalPrice / 50) * 50;
                     />
                     Segelbåt med masten på (+15%)
                 </label>
+
                 <label className="flex items-center">
                     <input
                         type="checkbox"
