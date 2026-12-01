@@ -30,8 +30,16 @@ const PriceCalculator = () => {
         return acc;
     }, 0);
 
+    // totalPrice += percentageOptions;
+    // const totalPriceRounded = Math.round(totalPrice / 50) * 50;
+
+
     totalPrice += percentageOptions;
-    const totalPriceRounded = Math.round(totalPrice / 50) * 50;
+
+// Fast prisökning på 500 kr
+totalPrice += 500;
+
+const totalPriceRounded = Math.round(totalPrice / 50) * 50;
 
     const handleCheckboxChange = (option: string) => {
         setSelectedOptions((prev) => ({
