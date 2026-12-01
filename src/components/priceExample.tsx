@@ -1,10 +1,10 @@
 import React, { useState, useEffect } from "react";
 
 const priceOptions = {
-    small: { dimensions: "30x20 cm", price: 100 },
-    medium: { dimensions: "50x30 cm", price: 200 },
-    large: { dimensions: "70x50 cm", price: 350 },
-    xl: { dimensions: "100x70 cm", price: 500 }
+    small: { dimensions: "50x10 cm", price: 8800 },
+    medium: { dimensions: "70x14 cm", price: 12800 },
+    large: { dimensions: "100x18 cm", price: 16000 },
+    xl: { dimensions: "160x30 cm", price: 22000 }
 };
 
 const PriceExample = () => {
@@ -18,9 +18,10 @@ const PriceExample = () => {
 
     return (
         <div className="flex flex-col items-center p-6 bg-gray-900 border rounded-lg w-70">
-            <h2 className="text-xl font-bold mb-4">Prisförslag</h2>
+            <h2 className="text-xl font-bold ">Prisförslag </h2>
+            <p className=" font-semibold mb-4">Inkl moms:</p>
 
-            <label className="mb-2">Välj storlek:</label>
+            <label className="mb-2">Välj skyltstorlek:</label>
             <select
                 className="p-2 border rounded mb-4 text-white-500 bg-gray-800"
                 value={selectedSize}

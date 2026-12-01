@@ -9,7 +9,11 @@ const Header = () => {
     return (
         <header className="bg-gray-900 text-white p-4 shadow-md fixed w-full top-0 z-50">
             <div className="container mx-auto flex justify-between items-center">
-                <h1 className="text-xl font-bold">Buckards Båtar</h1>
+                <h1 className="text-xl font-bold">
+                    <Link to="/" className="hover:underline">
+                        Buckards Båtar
+                    </Link>
+                </h1>
                 <button onClick={() => setIsOpen(!isOpen)} className="md:hidden">
                     ☰
                 </button>
@@ -18,7 +22,7 @@ const Header = () => {
                         } md:flex space-x-4 absolute md:static bg-gray-900 w-full md:w-auto top-full left-0 p-4 md:p-0`}
                 >
                     <Link to="/" className="block py-2 md:inline-block">Hem</Link>
-                    <div className="relative">
+                    {/* <div className="relative">
                         <button
                             onClick={() => setSignsOpen(!signsOpen)}
                             className="block py-2 md:inline-block focus:outline-none"
@@ -33,13 +37,15 @@ const Header = () => {
                                 <Link to="/faq" className="block px-4 py-2 hover:bg-gray-700">Vanliga frågor</Link>
                             </div>
                         )}
-                    </div>
+                    </div> */}
 
 
-
+                    <Link to="/signs" className="block py-2 md:inline-block">Designverktyg</Link>
                     <Link to="/about" className="block py-2 md:inline-block">Om oss</Link>
                     <Link to="/contact" className="block py-2 md:inline-block">Kontakt</Link>
-                    <div className="relative">
+                    <Link to="/inplastning" className="block py-2 md:inline-block">Inplastning</Link>
+                    <Link to="/polering" className="block py-2 md:inline-block">Polering</Link>
+                    {/* <div className="relative">
                         <button
                             onClick={() => setServicesOpen(!servicesOpen)}
                             className="block py-2 md:inline-block focus:outline-none"
@@ -53,7 +59,7 @@ const Header = () => {
                             </div>
                         )}
                     </div>
-                    <Link to="/login" className="block py-2 md:inline-block">Logga in</Link>
+                    <Link to="/login" className="block py-2 md:inline-block">Logga in</Link> */}
 
 
 
